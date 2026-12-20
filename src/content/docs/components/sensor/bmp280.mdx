@@ -46,8 +46,7 @@ sensor:
 
 ## Configuration variables
 
-- **temperature** (*Optional*): The information for the temperature.
-  sensor
+- **temperature** (*Optional*): The information for the temperature sensor.
 
   - **oversampling** (*Optional*): The oversampling parameter for the temperature sensor.
     See [Oversampling Options](#bmp280-oversampling).
@@ -62,7 +61,7 @@ sensor:
   - All other options from [Sensor](/components/sensor).
 
 - **iir_filter** (*Optional*): Set up an Infinite Impulse Response filter to increase accuracy. One of
-  `OFF`, `2x`, `4x`, `16x`. Defaults to `OFF`.
+  `OFF`, `2x`, `4x`, `8x`, `16x`. Defaults to `OFF`.
 
 - **update_interval** (*Optional*, [Time](/guides/configuration-types/#time)): The interval to check the
   sensor. Defaults to `60s`.
@@ -74,7 +73,7 @@ I²C Configuration variables:
 
 SPI Configuration variables:
 
-- **cs_pin** (*Optional*, [Pin Schema](/guides/configuration-types/#pin-schema)): The CS pin of the BMP280 sensor.
+- **cs_pin** (**Required**, [Pin Schema](/guides/configuration-types/#pin-schema)): The CS pin of the BMP280 sensor.
 
 <Figure
   src={bmp280FullImg}
@@ -104,4 +103,4 @@ configure this amount. Possible oversampling values:
 - [BME680 Temperature+Pressure+Humidity+Gas Sensor](/components/sensor/bme680/)
 - [BMP085 Temperature+Pressure Sensor](/components/sensor/bmp085/)
 - [BMP280 Library](https://github.com/adafruit/Adafruit_BMP280_Library) by [Adafruit](https://www.adafruit.com/)
-- <APIRef text="bmp280.h" path="bmp280/bmp280.h" />
+- <APIRef text="bmp280_base.h" path="bmp280_base/bmp280_base.h" />
